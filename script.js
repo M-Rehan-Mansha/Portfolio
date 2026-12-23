@@ -30,13 +30,13 @@ var PROJECTS = [
     img: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80"
   },
   {
-    name: "Arabs Exclusive",
-    cat: "Niche E-commerce Store",
-    built: "Full store build & optimization",
-    desc: "A specialized e-commerce experience designed around product discovery, customer trust and conversion — homepage structure, product pages, collections, offers and mobile experience.",
-    tags: ["Shopify", "Homepage", "Product Pages", "Trust Elements"],
-    url: "http://arabsexclusive.store/",
-    img: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80"
+    name: "MOTOVAULT",
+    cat: "Automotive Accessories Brand",
+    built: "Full store build & branding",
+    desc: "A premium car accessories store for the German market — brand identity, custom Shopify theme, German-language product pages, structured collections, bundle offers and mobile experience.",
+    tags: ["Shopify", "Branding", "Product Pages", "German Market"],
+    url: "https://motovault.autos/",
+    img: "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=800&q=80"
   },
   {
     name: "Store Optimization",
