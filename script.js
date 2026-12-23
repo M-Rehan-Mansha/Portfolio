@@ -21,15 +21,6 @@ var CONFIG = {
 
 var PROJECTS = [
   {
-    name: "The Darna Store",
-    cat: "Home & Kitchen E-commerce Brand",
-    built: "Complete brand build",
-    desc: "A modern e-commerce brand focused on practical home and kitchen products — positioning, Shopify experience, product presentation and conversion-focused structure.",
-    tags: ["Brand Positioning", "Shopify", "Product Research", "CRO"],
-    url: "https://thedarna.store/",
-    img: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80"
-  },
-  {
     name: "MOTOVAULT",
     cat: "Automotive Accessories Brand",
     built: "Full store build & branding",
@@ -37,6 +28,15 @@ var PROJECTS = [
     tags: ["Shopify", "Branding", "Product Pages", "German Market"],
     url: "https://motovault.autos/",
     img: "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    name: "ALM Cosmetic",
+    cat: "Skincare & Hair Care Brand",
+    built: "Complete store redesign & build",
+    desc: "A skincare and hair care store for the Pakistani market — premium storefront design, product pages, category structure, cash on delivery ordering, WhatsApp support and mobile experience.",
+    tags: ["Store Design", "Product Pages", "Cash on Delivery", "Mobile"],
+    url: "https://almcosmetic.pages.dev/",
+    img: "https://almcosmetic.pages.dev/img/face-serum-dropper.webp"
   },
   {
     name: "Store Optimization",
