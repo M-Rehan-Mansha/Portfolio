@@ -15,7 +15,7 @@
 var CONFIG = {
   facebook: "https://www.facebook.com/share/19p7LzBzhK/?mibextid=wwXIfr",
   instagram: "https://www.instagram.com/itsrehanmansha",
-  linkedin: "https://www.linkedin.com/in/muhammad-rehan-mansha",
+  linkedin: "https://www.linkedin.com/in/muhammad-rehan-mansha-967202338/",
   email: "rehanmanshallc@gmail.com",
 };
 
