@@ -27,7 +27,7 @@ var PROJECTS = [
     desc: "A premium car accessories store for the German market — brand identity, custom Shopify theme, German-language product pages, structured collections, bundle offers and mobile experience.",
     tags: ["Shopify", "Branding", "Product Pages", "German Market"],
     url: "https://motovault.autos/",
-    img: "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=800&q=80"
+    img: "https://images.unsplash.com/photo-1750474119713-42262bd7c2f2?auto=format&fit=crop&w=1200&q=80"
   },
   {
     name: "ALM Cosmetic",
