@@ -17,6 +17,7 @@ var CONFIG = {
   instagram: "https://www.instagram.com/itsrehanmansha",
   linkedin: "https://www.linkedin.com/in/muhammad-rehan-mansha-967202338/",
   email: "rehanmanshallc@gmail.com",
+  whatsapp: "923402821631",
 };
 
 var PROJECTS = [
@@ -218,14 +219,15 @@ var PROJECTS = [
     f.querySelectorAll('input, textarea, select').forEach(el => el.style.borderColor = "");
 
     submitBtn.disabled = true;
-    submitBtn.textContent = "OPENING EMAIL...";
+    submitBtn.textContent = "OPENING WHATSAPP...";
     submitBtn.style.opacity = "0.7";
     submitBtn.style.cursor = "wait";
 
-    if (CONFIG.email) {
-      location.href = "mailto:" + CONFIG.email +
-        "?subject=" + encodeURIComponent("Portfolio Inquiry: " + v.type) +
-        "&body=" + encodeURIComponent("Name: " + v.name + "\nEmail: " + v.email + "\nBudget: " + v.budget + "\n\nMessage:\n" + v.message);
+    if (CONFIG.whatsapp) {
+      var waUrl = "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(
+        "*New portfolio inquiry*\n\nName: " + v.name + "\nEmail: " + v.email + "\nProject type: " + v.type + "\nBudget: " + v.budget + "\n\nMessage:\n" + v.message);
+      var waWin = window.open(waUrl, "_blank");
+      if (waWin) waWin.opener = null; else location.href = waUrl;
     }
 
     setTimeout(function () {
@@ -234,7 +236,7 @@ var PROJECTS = [
       submitBtn.style.opacity = "1";
       submitBtn.style.cursor = "pointer";
       m.style.color = "var(--gold)";
-      m.textContent = "Email client opened. If it didn't open, please email me directly.";
+      m.textContent = "WhatsApp opened with your details. Press send there to deliver your inquiry. If it didn't open, please email me directly.";
     }, 1000);
   });
 
