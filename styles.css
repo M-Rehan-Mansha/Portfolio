@@ -1661,3 +1661,11 @@ label {
   font-weight: 800;
   letter-spacing: 0.05em;
 }
+
+/* Footer tagline spacing on tablet and desktop */
+@media (min-width: 641px) {
+  footer b + small,
+  footer small + small {
+    margin-left: 0.75rem;
+  }
+}
