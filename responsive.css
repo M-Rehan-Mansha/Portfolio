@@ -809,3 +809,20 @@ body {
     padding-bottom: max(2rem, calc(1.5rem + env(safe-area-inset-bottom)));
   }
 }
+
+/* Header: proper three-line menu icon, and keep the "Let's Work Together" button where it fits */
+@media (max-width: 900px) {
+  .burger {
+    flex-direction: column;
+  }
+
+  .burger i {
+    margin: 2px auto;
+  }
+}
+
+@media (min-width: 600px) and (max-width: 900px) {
+  .nav .nav-desktop-cta {
+    display: inline-flex !important;
+  }
+}
