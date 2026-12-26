@@ -223,6 +223,21 @@ var PROJECTS = [
     submitBtn.style.opacity = "0.7";
     submitBtn.style.cursor = "wait";
 
+    /* Email copy, so the inquiry still arrives if WhatsApp is closed without sending */
+    var emailed = false;
+    if (CONFIG.email) {
+      fetch("https://formsubmit.co/ajax/" + CONFIG.email, {
+        method: "POST",
+        keepalive: true,
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify({ Name: v.name, email: v.email, "Project type": v.type, Budget: v.budget, Message: v.message, _subject: "New portfolio inquiry: " + v.type, _template: "table", _captcha: "false" })
+      }).then(function (r) { return r.json(); }).then(function (r) {
+        emailed = String(r.success) === "true";
+        if (emailed && m.textContent) m.textContent = sentText;
+      }).catch(function () { });
+    }
+    var sentText = "Thank you, your inquiry was sent. For a faster reply, press send in WhatsApp too.";
+
     if (CONFIG.whatsapp) {
       var waUrl = "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(
         "*New portfolio inquiry*\n\nName: " + v.name + "\nEmail: " + v.email + "\nProject type: " + v.type + "\nBudget: " + v.budget + "\n\nMessage:\n" + v.message);
@@ -236,7 +251,7 @@ var PROJECTS = [
       submitBtn.style.opacity = "1";
       submitBtn.style.cursor = "pointer";
       m.style.color = "var(--gold)";
-      m.textContent = "WhatsApp opened with your details. Press send there to deliver your inquiry. If it didn't open, please email me directly.";
+      m.textContent = emailed ? sentText : "WhatsApp opened with your details. Press send there to deliver your inquiry. If it didn't open, please email me directly.";
     }, 1000);
   });
 
