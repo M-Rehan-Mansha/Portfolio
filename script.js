@@ -22,11 +22,11 @@ var CONFIG = {
 
 var PROJECTS = [
   {
-    name: "MOTOVAULT",
+    name: "MOTOVAULT UAE",
     cat: "Automotive Accessories Brand",
     built: "Full store build & branding",
-    desc: "A premium car accessories store for the German market — brand identity, custom Shopify theme, German-language product pages, structured collections, bundle offers and mobile experience.",
-    tags: ["Shopify", "Branding", "Product Pages", "German Market"],
+    desc: "A premium car accessories store for UAE drivers — brand identity, custom Shopify theme, English and Arabic storefront, cash on delivery, free UAE delivery, bundle offers and mobile experience.",
+    tags: ["Shopify", "Branding", "English & Arabic", "Cash on Delivery"],
     url: "https://motovault.autos/",
     img: "https://images.unsplash.com/photo-1750474119713-42262bd7c2f2?auto=format&fit=crop&w=1200&q=80"
   },
