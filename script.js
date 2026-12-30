@@ -31,13 +31,15 @@ var PROJECTS = [
     img: "https://images.unsplash.com/photo-1750474119713-42262bd7c2f2?auto=format&fit=crop&w=1200&q=80"
   },
   {
-    name: "ALM Cosmetic",
-    cat: "Skincare & Hair Care Brand",
-    built: "Complete store redesign & build",
-    desc: "A skincare and hair care store for the Pakistani market — premium storefront design, product pages, category structure, cash on delivery ordering, WhatsApp support and mobile experience.",
-    tags: ["Store Design", "Product Pages", "Cash on Delivery", "Mobile"],
-    url: "https://almcosmetic.pages.dev/",
-    img: "https://almcosmetic.pages.dev/img/face-serum-dropper.webp"
+    name: "Rehan & Co",
+    cat: "Business Learning Platform",
+    built: "Full website design & build",
+    desc: "My own business study platform, set inside a 3D company building — eight rooms, 64 full lessons with diagrams and quizzes, study paths, a final exam and a business simulator.",
+    tags: ["Web Design", "3D Visuals", "64 Lessons", "Business Simulator"],
+    url: "https://co.rehanmansha.online/",
+    img: "https://co.rehanmansha.online/img/wide.jpg",
+    pos: "80% center",
+    btn: "VIEW LIVE WEBSITE"
   },
   {
     name: "Store Optimization",
@@ -79,9 +81,9 @@ var PROJECTS = [
   });
 
   d.getElementById("projects").innerHTML = PROJECTS.map(function (p) {
-    var hasImg = p.img ? 'style="background-image: url(\'' + p.img + '\'); background-size: cover; background-position: center;"' : '';
+    var hasImg = p.img ? 'style="background-image: url(\'' + p.img + '\'); background-size: cover; background-position: ' + (p.pos || 'center') + ';"' : '';
     var imgClass = p.img ? 'has-image' : '';
-    var btnText = (p.url && p.url !== "#contact") ? "VIEW LIVE STORE" : "DISCUSS A SIMILAR PROJECT";
+    var btnText = (p.url && p.url !== "#contact") ? (p.btn || "VIEW LIVE STORE") : "DISCUSS A SIMILAR PROJECT";
     var btnLink = p.url ? esc(p.url) : "#contact";
     var targetAttr = (p.url && p.url !== "#contact") ? 'target="_blank" rel="noopener"' : '';
 
